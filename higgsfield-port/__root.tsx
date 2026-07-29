@@ -79,7 +79,7 @@ function buildHead(meta: AppMeta) {
     ],
     links: [
       { rel: "preconnect", href: "https://api.fontshare.com" },
-      { rel: "preconnect", href: "https://cdn.fontshare.com", crossOrigin: "anonymous" },
+      { rel: "preconnect", href: "https://cdn.fontshare.com", crossOrigin: "anonymous" as const },
       {
         rel: "stylesheet",
         href: "https://api.fontshare.com/v2/css?f[]=gambetta@400,401,500&display=swap",
